@@ -1,0 +1,15 @@
+return {
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        tsserver = {
+          settings = {
+            completions = { completeFunctionCalls = true },
+          },
+        },
+        eslint = {},
+      },
+    },
+  },
+}
